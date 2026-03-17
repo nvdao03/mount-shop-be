@@ -1,0 +1,6 @@
+version: "3"
+services:
+  mount-shop-be:
+    image: vandao/mountshop-production:v0
+    ports:
+      - 4000:4000
